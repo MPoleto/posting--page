@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>Blog</title>
+</head>
+<body>
+  <h1>Blog</h1>
+  <form>
+    <label for="post-titulo">Título</label>
+    <input type="text" id="post-titulo" minlength="2" maxlength="60" autofocus required>
+
+    <label for="post-conteudo">Conteúdo</label>
+    <textarea name="conteudo" id="post-conteudo" minlength="100" required></textarea>
+    
+    <input type="submit" value="Enviar">
+  </form>
+
+  <section>
+    <h2 id="renderizar-titulo"></h2>
+    <p id="renderizar-conteudo"></p>
+    <p id="renderizar-erro"></p>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>

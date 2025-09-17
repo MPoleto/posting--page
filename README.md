@@ -1,25 +1,25 @@
 # Postagem de blog
 
-> Projeto que simula a criação de um post semelhante a redes sociais. Onde terá um título e um texto qualquer a ser postado. E faz uma comunicação com uma API aberta.
+> Projeto que simula a criação de um post semelhante a redes sociais. Onde terá um título e um texto qualquer a ser postado. E fará uma comunicação com uma API aberta.
 
 ## Requisitos do projeto
-- [ ] Crie uma página web que contenha um input para titulo e outro para escrever um conteúdo. Obs: Obrigatório usar JavaScript.
+- Criar uma página web que contenha um input para titulo e outro para escrever um conteúdo. Obs: Obrigatório usar JavaScript.
 
 HTML:
-- Entrada de dados (input)  
+- [x] Entrada de dados (input)  
   - form
   - 2 inputs de texto
   - botão para requisição post
-- Saída de dados (output) - identificar com `id`
+- [x] Saída de dados (output) - identificar com `id`
   - tag de título para receber o título
   - tag de parágrafo para receber o conteúdo
 
 JS:
-- Seletores  
+- [x] Seletores  
   - Para aplicar evento de submit  
   - Para retirar título e conteúdo que quer enviar no post  
-  - Para renderizar o retorno do post, titulo e conteudo.
-- Ao criar um post, deve montar um objeto. A estrutura do objeto que será enviado na chamada de API post é a seguinte:
+  - Para renderizar o retorno do post, titulo e conteúdo
+- [x] Ao criar um post, deve-se montar um objeto. A estrutura do objeto que será enviado na chamada de API post é a seguinte:
   ```
   const data = {
     title: titulo.value,
@@ -35,4 +35,6 @@ JS:
   headers: {"Content-type": "application/json; charset=UTF-8"}
   ```
 
+CSS:
+- [x] Não precisa ser nada muito elaborado. Mas, o mínimo é sempre bom, um padding, uma margin entre os elementos, alguma fonte diferente.
 
