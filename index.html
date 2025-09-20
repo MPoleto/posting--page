@@ -10,17 +10,15 @@
   <h1>Blog</h1>
   <form>
     <label for="post-titulo">Título</label>
-    <input type="text" id="post-titulo" minlength="2" maxlength="60" autofocus required>
-
+    <input type="text" id="post-titulo" class="input__titulo" minlength="2" maxlength="60" placeholder="Qual o título do seu post?" autofocus required>
     <label for="post-conteudo">Conteúdo</label>
-    <textarea name="conteudo" id="post-conteudo" minlength="100" required></textarea>
-    
-    <input type="submit" value="Enviar">
+    <textarea name="conteudo" id="post-conteudo" class="textarea__conteudo" minlength="100" maxlength="1000" placeholder="Escreva aqui..." required></textarea>
+    <input type="submit" class="button" value="Enviar">
   </form>
 
-  <section>
-    <h2 id="renderizar-titulo"></h2>
-    <p id="renderizar-conteudo"></p>
+  <section id="renderizar-container">
+    <h2 id="renderizar-titulo" class="titulo__resultado"></h2>
+    <p id="renderizar-conteudo" class="conteudo__resultado"></p>
     <p id="renderizar-erro"></p>
   </section>
 
