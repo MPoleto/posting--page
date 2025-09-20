@@ -1,9 +1,11 @@
 # Postagem de blog
 
-> Projeto que simula a criação de um post semelhante a redes sociais. Onde terá um título e um texto qualquer a ser postado. E fará uma comunicação com uma API aberta.
+> Projeto que simula a criação de um post, semelhante às redes sociais, onde tem um título e um texto a ser postado. Além disso, faz comunicação com uma API aberta.
+
+*Além de atender aos requisitos, foi dado atenção à acessibilidade e responsividade da página.*
 
 ## Requisitos do projeto
-- Criar uma página web que contenha um input para titulo e outro para escrever um conteúdo. Obs: Obrigatório usar JavaScript.
+- Criar uma página web que contenha um input para título e outro para escrever um conteúdo. Obs: Obrigatório usar JavaScript.
 
 HTML:
 - [x] Entrada de dados (input)  
@@ -36,5 +38,4 @@ JS:
   ```
 
 CSS:
-- [x] Não precisa ser nada muito elaborado. Mas, o mínimo é sempre bom, um padding, uma margin entre os elementos, alguma fonte diferente.
-
+- [x] Não é necessário nada elaborado. Mas, o mínimo é sempre bom (padding, margin, fonte diferente).  
